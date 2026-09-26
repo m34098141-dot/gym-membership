@@ -1,0 +1,276 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f5f5;
+  color: #222;
+}
+
+/* NAVBAR */
+
+.navbar {
+  background: #222;
+  padding: 20px 50px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar h2 {
+  color: white;
+  margin: 0;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  margin-left: 25px;
+  font-weight: bold;
+}
+
+.navbar a:hover {
+  text-decoration: underline;
+}
+
+/* HOME */
+
+.home-container {
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.home-container h1 {
+  font-size: 45px;
+}
+
+.home-container p {
+  font-size: 20px;
+}
+
+/* PLANS */
+
+.plans-container {
+  padding: 50px;
+  text-align: center;
+}
+
+.plans-container h1 {
+  font-size: 40px;
+  margin-bottom: 40px;
+}
+
+.plans-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.plan-card {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.12);
+}
+
+.plan-card h2 {
+  font-size: 25px;
+}
+
+.plan-card h3 {
+  font-size: 28px;
+}
+
+.plan-card p {
+  color: #666;
+}
+
+.plan-card button {
+  padding: 10px 25px;
+  border: none;
+  border-radius: 7px;
+  background: #222;
+  color: white;
+  cursor: pointer;
+}
+
+.plan-card button:hover {
+  background: #444;
+}
+
+/* JOIN GYM */
+
+.join-page {
+  min-height: 85vh;
+  display: flex;
+  justify-content: center;
+  padding: 50px 20px;
+}
+
+.join-card {
+  width: 500px;
+  background: white;
+  padding: 35px;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.12);
+}
+
+.join-card h1 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.join-card label {
+  display: block;
+  margin-top: 18px;
+  margin-bottom: 8px;
+  font-weight: bold;
+}
+
+.join-card input,
+.join-card select {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 13px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 15px;
+}
+
+.join-card button {
+  width: 100%;
+  margin-top: 25px;
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+  background: #222;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.join-card button:hover {
+  background: #444;
+}
+
+/* MEMBERSHIP PREVIEW */
+
+.membership-preview {
+  margin-top: 25px;
+  padding: 20px;
+  border-radius: 12px;
+  background: #f2f2f2;
+  border: 1px solid #ddd;
+}
+
+.membership-preview h2 {
+  text-align: center;
+  margin-top: 0;
+}
+
+.membership-preview p {
+  margin: 10px 0;
+}
+
+/* HISTORY */
+
+.history-container {
+  text-align: center;
+  padding: 70px 20px;
+}
+
+.history-container h1 {
+  font-size: 40px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 800px) {
+  .plans-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .navbar {
+    padding: 20px;
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .navbar a {
+    margin: 0 8px;
+  }
+
+  .plans-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .plans-container {
+    padding: 30px 20px;
+  }
+
+  .join-card {
+    width: 100%;
+  }
+}
+
+/* MEMBERSHIP HISTORY */
+
+.history-container {
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.history-container h1 {
+  font-size: 40px;
+  margin-bottom: 30px;
+}
+
+.history-button {
+  padding: 12px 25px;
+  background: #222;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-bottom: 25px;
+}
+
+.history-button:hover {
+  background: #444;
+}
+
+.history-table-wrapper {
+  width: 95%;
+  max-width: 1100px;
+  margin: auto;
+  overflow-x: auto;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+}
+
+.history-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.history-table th {
+  background: #222;
+  color: white;
+  padding: 15px;
+  text-align: left;
+}
+
+.history-table td {
+  padding: 15px;
+  border-bottom: 1px solid #ddd;
+  text-align: left;
+}
+
+.history-table tbody tr:hover {
+  background: #f5f5f5;
+}
