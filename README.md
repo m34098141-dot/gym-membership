@@ -1,16 +1,57 @@
-# React + Vite
+# Gym Membership Management System
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Project Description
+The Gym Membership Management System is a web application designed to help users explore gym membership plans and manage their membership information. It provides a simple and user-friendly interface for accessing gym-related services.
 
-Currently, two official plugins are available:
+## Technologies Used
+- React.js
+- Vite
+- JavaScript
+- HTML5
+- CSS3
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
+- User-friendly interface
+- Gym membership plan information
+- Membership registration
+- Responsive website design
 
-## React Compiler
+## Installation and Execution Instructions
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Prerequisites
+- Node.js
+- npm
+- Git
 
-## Expanding the ESLint configuration
+### Steps to Run the Project
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/m34098141-dot/gym-membership.git
+   ```
+
+2. Navigate to the project folder:
+
+   ```bash
+   cd gym-membership
+   ```
+
+3. Install the dependencies:
+
+   ```bash
+   npm install
+   ```
+
+4. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+5. Open the local URL displayed in the terminal, usually:
+
+   `http://localhost:5173`
+
+## Project Purpose
+This project was developed as an academic/personal project to demonstrate web development skills and the use of React for building interactive user interfaces.
